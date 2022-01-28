@@ -16,8 +16,8 @@ That brings me to the new idea, see below.
 >So, here is the current status:
 >
 >1. I stop active developing right know.
->2. Fixes and updates to keep it up running with new NC updates.
->3. Thinking about a migration path to the maybe new project (see below).
+>2. I will do fixes and updates to keep it up running with new NC updates.
+>3. I will think about a migration path to the maybe new project (see below).
 
 ### Whats next?
 Here are the facts:
@@ -25,3 +25,5 @@ Here are the facts:
 * There are many more things somebody like to track.
 * In my business time I would like to use some tables for many things, but there is just spreadsheets with different advantages.
 
+I like to make an app that allows the user to create tables from templates or from scratch. You can add all kind of columns you like, smoothly integrated within the NC environment.
+https://github.com/datenangebot/tables
